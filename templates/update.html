@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{% block body %}
+    <div class="container">  
+  <h1 class="text-center">Update Employees Details</h1>
+  <form action="/update/{{employee.sno}}" method="POST"></form>
+    <div class="mb-3">
+      <label for="name">Full Name:</label>
+      <input type="text" class="form-control" name="name" value="{{employee.name}}" placeholder="Enter full name" required>
+    </div>
+    <div class="mb-3">
+      <label for="email">Email address:</label>
+      <input type="email" class="form-control"  placeholder="Enter email" name="email" value="{{employee.email}}"color="" required>
+    </div>
+    <div class="mb-3">
+         <button type="submit" class="btn btn-primary">Submit</button>
+    </div>
+ 
+  </form>
+ </div>
+{% endblock body %}
